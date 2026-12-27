@@ -1,0 +1,95 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1013;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 380px;
+    max-width: 90%;
+    padding: 40px;
+    background: #151b1f;
+    border: 1px solid #293136;
+    text-align: center;
+}
+
+h1 {
+    font-size: 38px;
+    font-style: italic;
+}
+
+h1 span {
+    color: #f12e3c;
+}
+
+.subtitle {
+    color: #aab2b9;
+    margin: 15px 0 30px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    background: #0b1013;
+    border: 1px solid #293136;
+    color: white;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #f12e3c;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register {
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.register a {
+    color: #f12e3c;
+    text-decoration: none;
+}
+
+.message {
+    color: #f12e3c;
+    margin-bottom: 15px;
+}
+input {
+    border-radius: 15px;
+}
+
+button {
+    border-radius: 15px;
+}
+.login-container {
+    box-shadow: 0 10px 30px rgba(241, 46, 60, 0.25);
+}
+input[type="search"] {
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(241, 46, 60, 0.3);
+}
+.login-container input {
+    box-shadow: 0 10px 20px rgba(241, 46, 60, 0.8) !important;
+}
+.login-container input {
+    box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.65) !important;
+}
+

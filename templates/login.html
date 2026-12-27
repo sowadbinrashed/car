@@ -1,0 +1,54 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveMax | Login</title>
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <h1>Drive<span>Max</span></h1>
+        <p class="subtitle">Welcome Back!</p>
+
+        {% if messages %}
+            {% for message in messages %}
+                <p class="message">{{ message }}</p>
+            {% endfor %}
+        {% endif %}
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <input
+                type="text"
+                name="username"
+                placeholder="Username"
+                required
+                style="box-shadow: 0 5px 0 #cccccc, 0 8px 15px rgba(255, 255, 255, 0.25), inset 0 2px 4px rgba(0, 0, 0, 0.08) !important;"
+            >
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Password"
+                required
+                style="box-shadow: 0 5px 0 #cccccc, 0 8px 15px rgba(255, 255, 255, 0.25), inset 0 2px 4px rgba(0, 0, 0, 0.08) !important;"
+            >
+
+            <button type="submit">LOGIN</button>
+        </form>
+
+        <p class="register">
+            Don't have an account?
+            <a href="{% url 'register' %}">Register</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
